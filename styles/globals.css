@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.page h1, .page h2 {
+  font-style: italic;
+}
+
+.details {
+  background-color: #e6f9e6;
+}
+
+.rsvp {
+  background: url('/ISTEME.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.form input {
+  margin: 5px 0 15px;
+  padding: 10px;
+}
+
+.button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.button.green {
+  background-color: green;
+  color: white;
+}
